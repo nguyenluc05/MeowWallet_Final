@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_background">#FFF8E1</color> <!-- Màu kem nền -->
+    <color name="app_primary">#D7A876</color>    <!-- Màu nâu nút bấm -->
+    <color name="app_text_dark">#4E342E</color>  <!-- Màu chữ nâu đậm -->
+    <color name="input_stroke">#D7A876</color>
+    <color name="orange_btn">#FF9800</color>
+    <color name="gray_bg_light">#F5F5F5</color>
+     <!-- Màu cam tươi giống ảnh -->
+    <color name="gray_text">#757575</color><!-- Viền ô nhập liệu -->
+</resources>

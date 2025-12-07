@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF8E1"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Edit Budget"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#3E2723"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView android:text="Budget Name:" android:textColor="#5D4037" android:textStyle="bold" android:layout_marginBottom="5dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etBudgetName" android:layout_width="match_parent" android:layout_height="50dp" android:background="@drawable/bg_white_box" android:paddingHorizontal="10dp"/>
+
+    <TextView android:text="Link to Category:" android:textColor="#5D4037" android:textStyle="bold" android:layout_marginTop="15dp" android:layout_marginBottom="5dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="50dp" android:background="@drawable/bg_white_box">
+        <Spinner android:id="@+id/spinnerCategory" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </RelativeLayout>
+
+    <TextView android:text="Limit Amount (VND):" android:textColor="#5D4037" android:textStyle="bold" android:layout_marginTop="15dp" android:layout_marginBottom="5dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etBudgetLimit" android:layout_width="match_parent" android:layout_height="50dp" android:background="@drawable/bg_white_box" android:inputType="numberDecimal" android:paddingHorizontal="10dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="40dp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnCancel"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="50dp"
+            android:text="Cancel"
+            android:background="@drawable/bg_button_white_border"
+            android:layout_marginEnd="5dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnDelete"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="50dp"
+            android:text="Delete"
+            android:textColor="#FFF"
+            android:backgroundTint="#D32F2F"
+            android:background="@drawable/bg_button_orange"
+            android:layout_marginHorizontal="5dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSave"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="50dp"
+            android:text="Update"
+            android:textColor="#FFF"
+            android:background="@drawable/bg_button_orange"
+            android:layout_marginStart="5dp"/>
+    </LinearLayout>
+</LinearLayout>

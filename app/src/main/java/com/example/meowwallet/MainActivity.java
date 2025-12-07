@@ -42,10 +42,10 @@ public class MainActivity extends AppCompatActivity {
                 String pass = etPass.getText().toString().trim();
 
                 if(email.equals("") || pass.equals("")) {
-                    Toast.makeText(MainActivity.this, "Vui lòng nhập đủ thông tin", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(MainActivity.this, "Please enter complete information", Toast.LENGTH_SHORT).show();
                 } else {
                     if(db.checkUser(email, pass)) {
-                        Toast.makeText(MainActivity.this, "Đăng nhập thành công!", Toast.LENGTH_SHORT).show();
+                        Toast.makeText(MainActivity.this, "Log in successfully!", Toast.LENGTH_SHORT).show();
 
                         // LƯU EMAIL USER VÀO BỘ NHỚ
                         SharedPreferences.Editor editor = getSharedPreferences("UserSession", MODE_PRIVATE).edit();
@@ -56,7 +56,7 @@ public class MainActivity extends AppCompatActivity {
                         startActivity(intent);
                         finish();
                     } else {
-                        Toast.makeText(MainActivity.this, "Sai thông tin đăng nhập", Toast.LENGTH_SHORT).show();
+                        Toast.makeText(MainActivity.this, "Incorrect login information", Toast.LENGTH_SHORT).show();
                     }
                 }
             }
